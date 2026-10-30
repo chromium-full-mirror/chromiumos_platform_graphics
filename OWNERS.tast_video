@@ -3,11 +3,9 @@
 # The tast ownership should be narrow to ensure no tests are added or
 # deleted without knowldedge.
 
-andrescj@google.com
+andrescj@chromium.org
 hiroh@chromium.org
-ihf@google.com
+ihf@chromium.org
 jchinlee@google.com
-mcasas@google.com
 nhebert@chromium.org
-pmolinalopez@google.com
-pwang@chromium.org
+pmolinalopez@chromium.org
