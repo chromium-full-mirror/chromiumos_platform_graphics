@@ -1,9 +1,3 @@
-video.PlatformDecoding.ffmpeg_vaapi_av1:
-  expectation: FAIL
-  tickets:
-  - b/356199665
-  since_build: R129-15966.0.0
-
 video.PlatformDecoding.vaapi_av1_files_from_bugs_346405213:
   expectation: FAIL
   tickets:
@@ -15,13 +9,6 @@ video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241731425:
   tickets:
   - b/241731425
   comments: "For test-vectors RPS_C_ericcson_5.hevc & VPSSPSPPS_A_Mainconcept_1.hevc the decoder goes into an error state, because the requested SPS does not exist. When attempting to decode these streams with FFMPEG, it also gives the same error."
-  since_build: R108-15183.70.0
-
-video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241733687:
-  expectation: FAIL
-  tickets:
-  - b/241733687
-  comments: "For the test-vector CONFWIN_A_Sony_1.hevc the decode-test binary fails to decode this stream, because the CHECK(gfx::Rect(pic->size()).Contains(pic->visible_rect()) assert is triggered in the H265VaapiWrapper l#441."
   since_build: R108-15183.70.0
 
 video.PlatformDecoding.vaapi_hevc_files_from_bugs_239819547:
@@ -109,10 +96,4 @@ video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241731425:
   expectation: FAIL
   tickets:
   - b/241731425
-  since_build: R128-15942.0.0
-
-video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241733687:
-  expectation: FAIL
-  tickets:
-  - b/241733687
   since_build: R128-15942.0.0
