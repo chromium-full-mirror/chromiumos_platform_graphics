@@ -4,12 +4,6 @@ video.ChromeStackDecoderVerification.hevc_files_from_bugs_239927523:
   - b/239927523
   failure_pattern: "failed to validate: \\[RAP_B_Bossen_2.hevc\\]"
 
-video.ChromeStackDecoderVerification.hevc_files_from_bugs_241727534:
-  expectation: FAIL
-  tickets:
-  - b/241727534
-  failure_pattern: "failed to validate: \\[RPLM_B_qualcomm_4.hevc\\]"
-
 video.ChromeStackDecoderVerification.hevc_files_from_bugs_241731425:
   expectation: FAIL
   tickets:
