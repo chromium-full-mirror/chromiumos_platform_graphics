@@ -1,3 +1,13 @@
+video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241731425:
+  expectation: FAIL
+  tickets:
+  - b/241731425
+  comments: "For test-vectors RPS_C_ericcson_5.hevc &
+    VPSSPSPPS_A_Mainconcept_1.hevc the decoder goes into an error state,
+    because the requested SPS does not exist. When attempting to decode these
+    streams with FFMPEG, it also gives the same error."
+  since_build: R108-15183.70.0
+
 video.PlatformDecoding.vaapi_hevc_files_from_bugs_239819547:
   expectation: FAIL
   tickets:

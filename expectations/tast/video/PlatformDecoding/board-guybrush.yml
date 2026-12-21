@@ -91,9 +91,3 @@ video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241727534:
   tickets:
   - b/241727534
   since_build: R128-15942.0.0
-
-video.PlatformDecoding.ffmpeg_vaapi_hevc_files_from_bugs_241731425:
-  expectation: FAIL
-  tickets:
-  - b/241731425
-  since_build: R128-15942.0.0
